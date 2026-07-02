@@ -1,0 +1,10 @@
+name = "pipeline-pulse-proxy"
+main = "worker.js"
+compatibility_date = "2026-01-01"
+
+# Lock CORS to your Pages origin once deployed (recommended):
+# [vars]
+# ALLOWED_ORIGIN = "https://neha-rani-r.github.io"
+
+# Secret (never commit the key itself):
+#   npx wrangler secret put ANTHROPIC_API_KEY

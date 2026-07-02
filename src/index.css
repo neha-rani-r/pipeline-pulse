@@ -1,0 +1,18 @@
+@import "tailwindcss";
+
+@keyframes pulseScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+.pulse-scroll { animation: pulseScroll linear infinite; }
+@media (prefers-reduced-motion: reduce) {
+  .pulse-scroll { animation: none; }
+}
+
+textarea:focus,
+button:focus-visible {
+  outline: 2px solid #4fd6b8;
+  outline-offset: 2px;
+}
+textarea { resize: vertical; }
+::selection { background: rgba(79, 214, 184, 0.3); }
